@@ -1,3 +1,6 @@
+> **Archived.** This repo is no longer maintained.
+> Use the upstream [dapr/quickstarts](https://github.com/dapr/quickstarts) instead.
+
 # Dapr Quickstarts and Tutorials
 
 [![Build Status](https://github.com/dapr/quickstarts/workflows/samples/badge.svg?event=push&branch=master)](https://github.com/dapr/quickstarts/actions?workflow=samples)
